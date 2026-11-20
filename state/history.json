@@ -150,6 +150,18 @@
         "pan sauce",
         "resting protein"
       ]
+    },
+    {
+      "date": "2026-11-20",
+      "slug": "24-tagine",
+      "title": "Lamb Tagine with Preserved Lemon",
+      "level": 2,
+      "skills": [
+        "spice blending",
+        "low slow braising without liquid",
+        "preserving lemons",
+        "sweet-savoury balance"
+      ]
     }
   ]
 }

@@ -173,6 +173,17 @@
         "nut sauce emulsion",
         "basting and browning"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "slug": "17-risotto-alla-milanese",
+      "title": "Risotto alla Milanese",
+      "level": 2,
+      "skills": [
+        "risotto technique",
+        "mantecatura",
+        "stock ladling"
+      ]
     }
   ]
 }

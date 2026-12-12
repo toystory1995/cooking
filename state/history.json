@@ -184,6 +184,17 @@
         "mantecatura",
         "stock ladling"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "21-wontons-in-chilli-oil",
+      "title": "Wontons in Chilli Oil",
+      "level": 2,
+      "skills": [
+        "chilli oil",
+        "fast folding",
+        "blooming spices"
+      ]
     }
   ]
 }
